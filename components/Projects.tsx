@@ -33,8 +33,8 @@ const Projects = async () => {
                                 <div className='flex gap-2'>
                                     {project.github && 
                                         <AnimatedButton>
-                                            <Button  variant={"gradient"}>
-                                                <a href={project.github} target='_blank' className='link-button leading-none'>
+                                            <Button variant={"gradient"}>
+                                                <a href={project.github} target='_blank' className='link-button'>
                                                     <SiGithub></SiGithub>
                                                     {text("github")}
                                                 </a>
@@ -44,7 +44,7 @@ const Projects = async () => {
                                     {project.liveDemo && 
                                         <AnimatedButton>
                                             <Button variant={"gradient"}>
-                                                <a href={project.liveDemo} target='_blank' className='link-button leading-none'>
+                                                <a href={project.liveDemo} target='_blank' className='link-button'>
                                                     <ExternalLink></ExternalLink>
                                                     {text("liveDemo")}
                                                 </a>
@@ -54,7 +54,7 @@ const Projects = async () => {
                                     {project.videoDemo && 
                                         <AnimatedButton>
                                             <Button variant={"gradient"}>
-                                                <a href={project.videoDemo} target='_blank' className='link-button leading-none'>
+                                                <a href={project.videoDemo} target='_blank' className='link-button'>
                                                     <PlayCircle></PlayCircle>
                                                     {text("videoDemo")}
                                                 </a>
@@ -66,7 +66,7 @@ const Projects = async () => {
                                     <h4>Technologies:</h4>
                                     <ul className='flex flex-wrap gap-2 mt-2'>
                                         {project.technologies.map((tech) => (
-                                            <li key={tech} className='text-sm border-[1.5px] border-primary rounded-xl p-1.5 px-2 h-9 inline-flex items-center justify-center'>{tech}</li>
+                                            <li key={tech} className='text-sm border-[1.5px] border-primary rounded-xl p-1.5 px-2'>{tech}</li>
                                         ))}
                                     </ul>
                                 </div>

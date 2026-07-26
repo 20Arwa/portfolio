@@ -11,7 +11,7 @@ import "../globals.css";
 //   subsets: ["arabic"],
 // });
 
-const noto_sans_arabic = Tajawal({
+const noto_sans_arabic = Cairo({
   variable: "--font-noto-sans-arabic",
   subsets: ["arabic"],
   weight: ["300", "400", "500", "700"],

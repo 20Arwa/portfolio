@@ -18,7 +18,7 @@ const Hero = () => {
                     className="space-y-1.5 sm:w-3/5 section-container"
                 >
                         <h2 className="text-4xl font-bold">{text("title")}</h2>
-                        <h1 className="text-5xl text-secondary font-extrabold my-5 py-1">{text("sub-title")}</h1>
+                        <h1 className="text-5xl text-primary font-extrabold my-5 py-1">{text("sub-title")}</h1>
                         <p className="text-lg">{text("about")}</p>
                         <div className="mt-5 flex gap-2 sm:justify-center text-foreground">
                             <AnimatedButton>
