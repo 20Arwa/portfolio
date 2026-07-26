@@ -1,26 +1,27 @@
 # Personal Portfolio
 
-A modern and responsive personal portfolio showcasing my projects, technical skills, and experience as a Full-Stack Developer.
+A modern, responsive, and bilingual (English & Arabic) personal portfolio showcasing my projects, technical skills, and experience as a Full-Stack Developer.
 
 ---
 
 ## Live Demo
-https://your-domain.com
+portfolio-gamma-seven-92.vercel.app
 
 ---
 
-
 ## Features
 - Responsive design
+- Bilingual support (English & Arabic)
 - Dark mode
 - Animated UI
 - Projects showcase
 - Contact section
 
+---
 
 ## Preview
 
-![Home](screenshots/home.png)
+![Home](public/screenshots/home.png)
 
 ---
 
@@ -29,13 +30,11 @@ https://your-domain.com
 - TypeScript
 - Tailwind CSS
 - Framer Motion
+- next-intl
 
 ---
 
-
-## Getting Started (Run Locally)
-
-## 🚀 Run Locally
+## Run Locally
 
 ```bash
 git clone https://github.com/20Arwa/portfolio.git
@@ -45,5 +44,3 @@ npm run dev
 ```
 
 Then open **http://localhost:3000** in your browser.
-
-

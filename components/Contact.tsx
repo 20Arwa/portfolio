@@ -16,8 +16,8 @@ const Contact = async () => {
                     return (
                         <StaggerAnimation key={index} index={index} >
                             <HoverFloat className="bg-[linear-gradient(70deg,#B36BFF_0%,#CA91FF_50%,#E8CCFF_100%)] hover:bg-[linear-gradient(0deg,#B36BFF_0%,#CA91FF_50%,#E8CCFF_100%)] rounded-full ">
-                            <a href={cont.link} target="_blank" className="block w-full h-full p-2">
-                                <Icon size={22} color={cont.color} />
+                            <a href={cont.link} target="_blank" className="block w-full h-full p-2.5">
+                                <Icon size={25} color={cont.color} />
                             </a>
                             </HoverFloat>
                         </StaggerAnimation>

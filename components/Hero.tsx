@@ -9,7 +9,7 @@ const Hero = () => {
 
     return (
         <section id="home" className="h-screen gradient-hero pt-20">
-                <div className="w-full h-full flex items-center justify-center text-center">
+                <div className="w-full h-full flex items-center sm:justify-center sm:text-center">
                 <motion.div
                     initial={{ opacity: 0, y: 40 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -19,7 +19,7 @@ const Hero = () => {
                         <h2 className="text-4xl font-bold">{text("title")}</h2>
                         <h1 className="text-5xl gradient-text  font-extrabold my-5 py-1">{text("sub-title")}</h1>
                         <p className="text-lg">{text("about")}</p>
-                        <div className="mt-5 flex gap-2 justify-center">
+                        <div className="mt-5 flex gap-2 sm:justify-center">
                             <AnimatedButton>
                                 <Button variant={"gradient"} className="">
                                     <a href="#projects" className="link-button">{text("projects-btn")}</a>
