@@ -18,7 +18,7 @@ const Navbar = () => {
 
     return (
     <nav className="fixed top-0 z-50 w-full py-2.5 bg-background backdrop-blur-md border-b border-primary/50">
-      <div className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
         <div className="relative flex h-16 items-center justify-between">
           <Popover className="relative sm:hidden">
             {({ close }) => (
