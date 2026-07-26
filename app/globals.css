@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-noto-sans-arabic: var(--font-noto-sans-arabic);
+  --font-cairo: var(--font-cairo);
   --font-manrope: var(--font-manrope);
 
   --color-background: var(--background);
@@ -54,17 +54,12 @@
 
 :root {
   --background: #0F0B1A;
-  --background-secondary: #150d25;
+  --background-secondary: #1D1530;
   --foreground: #F8FAFC;
   --card: #211730;
-  /* --card: #322347; */
   --card-foreground: #d6b5f8;
   --primary: #B575F0;
-  /* --primary: #8318E7; */
-  /* --primary: #9333EA; */
-  /* --secondary: #B575F0; */
   --accent: #ddbbff;
-
 
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
@@ -107,7 +102,7 @@
     font-family: var(--font-manrope);
   }
   html[lang="ar"] {
-    font-family: var(--font-noto-sans-arabic);
+    font-family: var(--font-cairo);
   }
 }
 
@@ -125,9 +120,6 @@
   }
 }
 
-
-
-
 @layer utilities {
   .gradient-hero {
     background: radial-gradient(
@@ -141,22 +133,11 @@
     background: linear-gradient(90deg, #7e22ce, #a855f7, #ca95ff);
   }
   .gradient-button {
-    background: linear-gradient(
-      0deg,
-      #A15BEA 0%,
-      #9650E4 50%,
-      #7B2CCF 100%
-    );
+    background: linear-gradient(0deg, #A15BEA 0%, #9650E4 50%, #7B2CCF 100%);
   }
 
   .gradient-text {
-    background: linear-gradient(
-      -300deg,
-      #8B2EE2,
-      #B575F0,
-      #D9B5FF
-    );
-
+    background: linear-gradient(-300deg, #8B2EE2, #B575F0, #D9B5FF);
 
     background-size: 100% 100%;
     background-repeat: no-repeat;

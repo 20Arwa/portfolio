@@ -5,7 +5,7 @@ A modern, responsive, and bilingual (English & Arabic) personal portfolio showca
 ---
 
 ## Live Demo
-[portfolio Demo](https://portfolio-gamma-seven-92.vercel.app/)
+[https://portfolio-gamma-seven-92.vercel.app/](https://portfolio-gamma-seven-92.vercel.app/)
 
 ---
 

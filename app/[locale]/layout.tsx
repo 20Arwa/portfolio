@@ -1,18 +1,14 @@
 import type { Metadata } from "next";
-import { Manrope , Cairo, Tajawal} from "next/font/google";
+import { Manrope , Cairo} from "next/font/google";
 import {NextIntlClientProvider, hasLocale} from 'next-intl';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import "../globals.css";
 
-// Arabic Font
-// const noto_sans_arabic = Cairo({
-//   variable: "--font-noto-sans-arabic",
-//   subsets: ["arabic"],
-// });
 
-const noto_sans_arabic = Cairo({
-  variable: "--font-noto-sans-arabic",
+// Arabic Font
+const cairo = Cairo({
+  variable: "--font-cairo",
   subsets: ["arabic"],
   weight: ["300", "400", "500", "700"],
 });
@@ -69,7 +65,7 @@ export default async function RootLayout({
     <html
       lang={locale}
       dir={locale === "ar" ? "rtl" : "ltr"}
-      className={`${noto_sans_arabic.variable} ${manrope.variable} h-full antialiased`}
+      className={`${cairo.variable} ${manrope.variable} h-full antialiased`}
     >
       <body className="">
         <NextIntlClientProvider>

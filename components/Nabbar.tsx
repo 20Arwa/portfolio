@@ -7,17 +7,17 @@ import {
 import { Menu } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import { useActiveSection } from './hooks/useActiveSection';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 const Navbar = () => {
     const text =  useTranslations("Navbar")
-
+    const locale = useLocale()
     const activeSection = useActiveSection()
 
     const links = ['home' , 'about' , 'skills' ,'projects' , 'contact' ]
 
     return (
-    <nav className="fixed top-0 z-50 w-full py-2.5 bg-background backdrop-blur-md border-b border-primary/50">
+    <nav className="fixed top-0 z-50 w-full py-2 bg-background backdrop-blur-md border-b-2 border-primary/50">
       <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
         <div className="relative flex h-16 items-center justify-between">
           <Popover className="relative sm:hidden">
@@ -26,7 +26,7 @@ const Navbar = () => {
                 <PopoverButton className="p-2 focus-visible:outline-0 cursor-pointer">
                   <Menu className="size-6" />
                 </PopoverButton>
-                <PopoverPanel className="fixed left-0 right-0 top-[84px] bg-card shadow-lg">
+                <PopoverPanel className="fixed left-0 right-0 top-[84px] bg-card shadow-lg border-b-2 border-primary/50">
                   <div className="p-2">
                     {links.map((link) => (
                       <a
@@ -47,7 +47,7 @@ const Navbar = () => {
             )}
           </Popover>
           <div className="flex shrink-0 items-center">
-            <h1 className="text-5xl font-bold text-primary py-2.5">{text("icon")}</h1>
+            <h1 className={` font-bold text-primary ${locale === "en" ? "text-5xl" : "text-[42px]"}`}>{text("icon")}</h1>
           </div>
 
           <div className="hidden sm:ml-6 sm:block">
