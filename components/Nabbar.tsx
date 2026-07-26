@@ -47,7 +47,7 @@ const Navbar = () => {
             )}
           </Popover>
           <div className="flex shrink-0 items-center">
-            <h1 className="text-5xl font-bold gradient-text py-2.5">{text("icon")}</h1>
+            <h1 className="text-5xl font-bold text-primary py-2.5">{text("icon")}</h1>
           </div>
 
           <div className="hidden sm:ml-6 sm:block">
