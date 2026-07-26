@@ -3,6 +3,7 @@ import { useTranslations  } from "next-intl"
 import { Button } from "./ui/button";
 import { motion } from "framer-motion"
 import AnimatedButton from "./animation/AnimatedButton";
+import { ArrowDownToLine, FolderOpen } from "lucide-react";
 
 const Hero = () => {
     const text = useTranslations("Hero")    
@@ -17,17 +18,23 @@ const Hero = () => {
                     className="space-y-1.5 sm:w-3/5 section-container"
                 >
                         <h2 className="text-4xl font-bold">{text("title")}</h2>
-                        <h1 className="text-5xl gradient-text  font-extrabold my-5 py-1">{text("sub-title")}</h1>
+                        <h1 className="text-5xl text-primary font-extrabold my-5 py-1">{text("sub-title")}</h1>
                         <p className="text-lg">{text("about")}</p>
-                        <div className="mt-5 flex gap-2 sm:justify-center">
+                        <div className="mt-5 flex gap-2 sm:justify-center text-foreground">
                             <AnimatedButton>
                                 <Button variant={"gradient"} className="">
-                                    <a href="#projects" className="link-button">{text("projects-btn")}</a>
+                                    <a href="#projects" className="link-button">
+                                        <FolderOpen></FolderOpen>
+                                        {text("projects-btn")}
+                                    </a>
                                 </Button>
                             </AnimatedButton>
                             <AnimatedButton>
                             <Button variant={"gradient"}>
-                                <a href="/Arwa-Hussain-Mohammad-CV.pdf" download className="link-button">{text("resume-btn")}</a>
+                                <a href="/Arwa-Hussain-Mohammad-CV.pdf" download className="link-button">
+                                    <ArrowDownToLine></ArrowDownToLine>
+                                    {text("resume-btn")}
+                                </a>
                             </Button>
                             </AnimatedButton>
                         </div>

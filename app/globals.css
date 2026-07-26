@@ -56,10 +56,12 @@
   --background: #0F0B1A;
   --background-secondary: #150d25;
   --foreground: #F8FAFC;
-  --card: #322347;
+  --card: #211730;
+  /* --card: #322347; */
   --card-foreground: #d6b5f8;
-  --primary: #9333EA;
-  --secondary: #C084FC;
+  --primary: #8318E7;
+  /* --primary: #9333EA; */
+  --secondary: #B575F0;
   --accent: #ddbbff;
 
 
@@ -95,7 +97,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
   }
   html {
     @apply scroll-smooth;
@@ -138,19 +140,32 @@
     background: linear-gradient(90deg, #7e22ce, #a855f7, #ca95ff);
   }
   .gradient-button {
-    background: linear-gradient(0deg, rgba(173, 97, 255, 1) 0%, rgba(168, 85, 247, 1) 50%, rgba(126, 34, 206, 1) 100%);
+    background: linear-gradient(
+      0deg,
+      #A15BEA 0%,
+      #9650E4 50%,
+      #7B2CCF 100%
+    );
   }
+
   .gradient-text {
-      background: linear-gradient(
+    background: linear-gradient(
       -300deg,
-      #9333EA,
-      #C084FC,
-      #E9D5FF
-      );
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
+      #8B2EE2,
+      #B575F0,
+      #D9B5FF
+    );
+
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
 }
 
 

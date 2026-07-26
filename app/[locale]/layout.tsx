@@ -1,15 +1,22 @@
 import type { Metadata } from "next";
-import { Manrope, Noto_Sans_Arabic} from "next/font/google";
+import { Manrope , Cairo, Tajawal} from "next/font/google";
 import {NextIntlClientProvider, hasLocale} from 'next-intl';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import "../globals.css";
 
 // Arabic Font
-const noto_sans_arabic = Noto_Sans_Arabic({
+// const noto_sans_arabic = Cairo({
+//   variable: "--font-noto-sans-arabic",
+//   subsets: ["arabic"],
+// });
+
+const noto_sans_arabic = Tajawal({
   variable: "--font-noto-sans-arabic",
   subsets: ["arabic"],
+  weight: ["300", "400", "500", "700"],
 });
+
 
 // English Font
 const manrope = Manrope({

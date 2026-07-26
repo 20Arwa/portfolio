@@ -15,7 +15,7 @@ const About = async () => {
                 </div>
                 <div className="space-y-3 sm:space-y-5">
                     <div className="">
-                        <div className="flex items-center gap-1 text-accent">
+                        <div className="flex items-center gap-1 text-secondary">
                             <GraduationCap size={20}></GraduationCap>
                             <h3 className="text-lg font-bold">{text("education")}</h3>
                         </div>
@@ -24,7 +24,7 @@ const About = async () => {
                         <p>{text("gpa")}</p>
                     </div>
                     <div>
-                        <div className="flex items-center gap-1 text-accent">
+                        <div className="flex items-center gap-1 text-secondary">
                             <Globe size={18}></Globe>
                             <h3 className="text-lg font-bold">{text("languages")}</h3>
                         </div>
