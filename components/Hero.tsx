@@ -1,0 +1,40 @@
+"use client"
+import { useTranslations  } from "next-intl"
+import { Button } from "./ui/button";
+import { motion } from "framer-motion"
+import AnimatedButton from "./animation/AnimatedButton";
+
+const Hero = () => {
+    const text = useTranslations("Hero")    
+
+    return (
+        <section id="home" className="h-screen gradient-hero pt-20">
+                <div className="w-full h-full flex items-center justify-center text-center">
+                <motion.div
+                    initial={{ opacity: 0, y: 40 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.8 }} 
+                    className="space-y-1.5 sm:w-3/5 section-container"
+                >
+                        <h2 className="text-4xl font-bold">{text("title")}</h2>
+                        <h1 className="text-5xl gradient-text  font-extrabold my-5 py-1">{text("sub-title")}</h1>
+                        <p className="text-lg">{text("about")}</p>
+                        <div className="mt-5 flex gap-2 justify-center">
+                            <AnimatedButton>
+                                <Button variant={"gradient"} className="">
+                                    <a href="#projects" className="link-button">{text("projects-btn")}</a>
+                                </Button>
+                            </AnimatedButton>
+                            <AnimatedButton>
+                            <Button variant={"gradient"}>
+                                <a href="/Arwa-Hussain-Mohammad-CV.pdf" download className="link-button">{text("resume-btn")}</a>
+                            </Button>
+                            </AnimatedButton>
+                        </div>
+                    </motion.div>
+                </div>
+        </section>
+    )
+}
+
+export default Hero

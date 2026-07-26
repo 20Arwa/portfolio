@@ -1,0 +1,63 @@
+{
+    "Navbar": {
+        "icon": "Arwa",
+        "Home": "Home",
+        "About": "About",
+        "Skills": "Skills",
+        "Projects": "Projects",
+        "Contact": "Contact"
+    },
+    "Hero": {
+        "title": "Hi, I'm Arwa Mohammad",
+        "sub-title": "A Full-stack developer",
+        "about": "I build modern and responsive web applications with a focus on clean architecture, exceptional user experiences, and scalable backend solutions.",
+        "projects-btn": "View Projects",
+        "resume-btn": "Download Resume"
+    }, 
+    "About":  {
+        "title": "About Me",
+        "des1": "I'm a Computer Science graduate and Full-Stack Developer passionate about building modern, user-friendly web applications. I enjoy turning ideas into real-world products through clean, maintainable code and continuously expanding my knowledge by learning new technologies and best practices.",
+        "des2": "My experience includes building full-stack applications with React, Next.js, Node.js, and Express, focusing on creating responsive interfaces, scalable backend solutions, and seamless user experiences.",
+
+        "education": "Education",
+        "degree": "Bachelor's Degree in Computer Science",
+        "honors": "First Class Honors (Excellent)",
+        "gpa": "GPA: 3.96 / 4.00",
+        
+        "languages": "Languages",
+        "arabic": "Arabic - Native",
+        "english": "English - Proficient"
+    },
+    "Skills" : {
+        "title": "Skills"
+    },
+    "Projects" : {
+        "title": "Projects",
+        "technologies": "Technologies",
+        "github": "Visit Github",
+        "liveDemo":"Live Demo",
+        "videoDemo": "Video Demo",
+        "ai-learning-assistant": {
+            "title": "AI Learning Assistant",
+            "description": "A comprehensive AI-powered learning platform that allows users to upload documents and interact with an AI assistant to answer questions, generate summaries, create flashcards and quizzes, and explain concepts based on the uploaded content."
+        },
+        "clothes-store": {
+            "title": "Clothes Store",
+            "description": "A modern e-commerce web application with product search, filtering, shopping cart functionality, and Stripe checkout integration."
+        },
+        "car-hub": {
+            "title": "Car Hub",
+            "description": "A responsive car browsing platform that allows users to search and filter vehicles by manufacturer, model, year, and fuel type."
+        },
+        "mulhem": {
+            "title": "Mulhem",
+            "description": "Graduation project: An AI-powered educational platform that helps Arabic-speaking children develop creative writing skills through story generation, grammar correction, text-to-speech, and image generation."
+        }
+    },
+    "Contact" : {
+        "title": "Contact"
+    }
+}
+    
+
+
