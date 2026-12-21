@@ -55,7 +55,7 @@ export const projects = [
             "Text-to-Speech",
             "Text-to-Image"
         ],
-        github: "https://github.com/20Arwa/Mulhem-GP-",
+        github: "https://github.com/20Arwa/Mulhem-GP",
         videoDemo: "https://drive.google.com/file/d/17MAthKLPYm-60mmUoMCGd_SEwJ-xXmuX/view?usp=drivesdk",
         image: "/projects/mulhem.png"
     },
