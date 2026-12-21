@@ -1,21 +1,24 @@
 # Personal Portfolio
 
-A modern, responsive, and bilingual (English & Arabic) personal portfolio showcasing my projects, technical skills, and experience as a Full-Stack Developer.
+A responsive and bilingual (English & Arabic) personal portfolio showcasing my projects, technical skills, and background as a Full-Stack Developer.
 
 ---
 
 ## Live Demo
-[https://portfolio-gamma-seven-92.vercel.app/](https://portfolio-gamma-seven-92.vercel.app/)
+
+[View Live Demo](https://portfolio-gamma-seven-92.vercel.app/)
 
 ---
 
 ## Features
-- Responsive design
-- Bilingual support (English & Arabic)
-- Dark mode
-- Animated UI
-- Projects showcase
-- Contact section
+
+* Responsive design
+* Bilingual support (English & Arabic)
+* RTL layout support
+* Smooth UI animations
+* Projects showcase
+* Technical skills section
+* Contact section
 
 ---
 
@@ -26,21 +29,44 @@ A modern, responsive, and bilingual (English & Arabic) personal portfolio showca
 ---
 
 ## Tech Stack
-- Next.js
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- next-intl
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* next-intl
 
 ---
 
-## Run Locally
+## Getting Started (Run Locally)
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/20Arwa/portfolio.git
 cd portfolio
+```
+
+### 2. Install dependencies
+
+```bash
 npm install
+```
+
+### 3. Run the development server
+
+```bash
 npm run dev
 ```
 
-Then open **http://localhost:3000** in your browser.
+---
+
+## Available Scripts
+
+```bash
+npm run dev
+npm run lint
+npm run build
+npm run start
+```
