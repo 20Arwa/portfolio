@@ -1,6 +1,6 @@
 "use client"
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 
 export default function HoverFloat({
     children,
@@ -9,11 +9,13 @@ export default function HoverFloat({
     children: React.ReactNode;
     className: string;
     }) {
+    const shouldReduceMotion = useReducedMotion()
+
     return (
         <motion.div
         className={className}
-        whileHover={{y: -4, scale: 1.08,}}
-        transition={{type: "spring", stiffness: 300, damping: 15,}}
+        whileHover={shouldReduceMotion ? undefined : { y: -2, scale: 1.02 }}
+        transition={{ duration: 0.2, ease: "easeOut" }}
       >
         {children}
       </motion.div>

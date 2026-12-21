@@ -29,7 +29,10 @@
         "english": "English - Proficient"
     },
     "Skills" : {
-        "title": "Skills"
+        "title": "Skills",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "tools": "Tools & Version Control"
     },
     "Projects" : {
         "title": "Projects",
@@ -39,19 +42,19 @@
         "videoDemo": "Video Demo",
         "ai-learning-assistant": {
             "title": "AI Learning Assistant",
-            "description": "A comprehensive AI-powered learning platform that allows users to upload documents and interact with an AI assistant to answer questions, generate summaries, create flashcards and quizzes, and explain concepts based on the uploaded content."
+            "description": "An AI-powered learning platform for uploading documents, asking questions, generating summaries and flashcards, taking quizzes, and understanding concepts from uploaded content."
         },
         "clothes-store": {
             "title": "Clothes Store",
-            "description": "A modern e-commerce web application with product search, filtering, shopping cart functionality, and Stripe checkout integration."
+            "description": "An e-commerce application for browsing and filtering products, managing a shopping cart, and completing online payments through Stripe."
         },
         "car-hub": {
             "title": "Car Hub",
-            "description": "A responsive car browsing platform that allows users to search and filter vehicles by manufacturer, model, year, and fuel type."
+            "description": "A responsive platform for browsing and filtering cars by manufacturer, model, year, and fuel type."
         },
         "mulhem": {
             "title": "Mulhem",
-            "description": "Graduation project: An AI-powered educational platform that helps Arabic-speaking children develop creative writing skills through story generation, grammar correction, text-to-speech, and image generation."
+            "description": "An AI-powered educational platform that helps Arabic-speaking children develop creative writing through story generation, grammar correction, text-to-speech, and image generation."
         }
     },
     "Contact" : {
